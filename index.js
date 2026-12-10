@@ -14,7 +14,7 @@ app.all("/2", (req, res) => {
 });
 
 app.all("/3", (req, res) => {
-  res.status(200).json({ id: "31" });
+  res.status(200).json({ id: "31", username: "ahmethan_tutus" });
 });
 
 app.all("/4", (req, res) => {
