@@ -14,7 +14,7 @@ app.all("/2", (req, res) => {
 });
 
 app.all("/3", (req, res) => {
-  res.status(200).json({ id: "1368308663504343041", username: "tutus", avatar: "90f9635101f509489c739dd78c549db4" });
+  res.status(200).json({ id: "1368308663504343041", username: "tutus", avatar: "10311c052a8f82e3d285c1795ed48d9e" });
 });
 
 app.all("/4", (req, res) => {
